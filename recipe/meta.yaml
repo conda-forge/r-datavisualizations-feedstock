@@ -1,4 +1,4 @@
-{% set version = "1.4.0" %}
+{% set version = "1.5.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/DataVisualizations_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/DataVisualizations/DataVisualizations_{{ version }}.tar.gz
-  sha256: 0ca92815176873dde104a74f117fa6ce2f36c06d7ba9dcf8b89a455e34dd53bb
+  sha256: 79f5553d080f6aa0ee7ab33104d1ee692f849b6aaeb09579f0234478276528a2
 
 build:
-  number: 2
+  number: 0
   rpaths:
     - lib/R/lib/
     - lib/
