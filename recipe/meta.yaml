@@ -3,7 +3,7 @@
 
 package:
   name: r-datavisualizations
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 79f5553d080f6aa0ee7ab33104d1ee692f849b6aaeb09579f0234478276528a2
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
